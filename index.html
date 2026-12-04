@@ -212,10 +212,44 @@
         </div>
         <p class="note"><span lang="ja">※ 支援的なロールプレイの試作であり、臨床用ツールではありません。</span><span lang="en">A supportive role-play prototype, not a clinical tool.</span></p>
       </article>
+
+      <!-- 05 Research -->
+      <article class="work" id="work-research">
+        <div class="work-head">
+          <span class="num">05</span>
+          <h2><span lang="ja">修士研究：価格とカテゴリを使うセッション推薦</span><span lang="en">Master's research: session-based recommendation with price and category</span></h2>
+          <span class="role"><span lang="ja">電気通信大学 大学院 · 進行中</span><span lang="en">UEC graduate school · in progress</span></span>
+        </div>
+        <div class="work-body">
+          <p>
+            <span lang="ja">セッション中の閲覧・購入の流れから次の商品を予測する推薦で、商品の価格とカテゴリを手がかりに加える研究です。マルチモーダル対照学習モデル MACL を論文の条件（Amazon 2018）で再現・コード監査し、NARM と SASRec に価格・カテゴリの経路を追加しました。「効いたか」だけでなく「なぜ効くか」を、価格のシャッフル、カテゴリのみの比較、テスト時の価格の入れ替え、McNemar／Wilcoxon 検定で切り分けています。</span>
+            <span lang="en">Session-based recommendation predicts the next item from what a shopper viewed and bought in one session; my research adds each item's price and category as signals. I reproduced and audited the multimodal contrastive model MACL under its paper's protocol (Amazon 2018), then added a price-and-category path to NARM and SASRec. Beyond "did it help", I test why: shuffled prices, category-only variants, swapping prices at test time, and McNemar / Wilcoxon tests.</span>
+          </p>
+          <div>
+            <ul class="ledger">
+              <li><span lang="ja">データセット</span><span lang="en">Datasets</span><b>Amazon 2018 ×5 · 2023 ×1</b></li>
+              <li><span lang="ja">MACL＋価格（Grocery）</span><span lang="en">MACL + price (Grocery)</span><b>+3.5–5.6%</b></li>
+              <li><span lang="ja">カテゴリ内MRR：実価格−シャッフル（2023, SASRec）</span><span lang="en">In-category MRR, real − shuffled price (2023, SASRec)</span><b>+1.08 (p&lt;0.001)</b></li>
+              <li><span lang="ja">次の再実験（3シード）</span><span lang="en">Next re-run (3 seeds)</span><b>240 runs</b></li>
+            </ul>
+            <p class="stack">PyTorch · RecBole · NARM · SASRec · MACL · RTX 4080 · McNemar / Wilcoxon</p>
+          </div>
+        </div>
+        <section class="progress" aria-label="Progress">
+          <p class="status-label"><span lang="ja">現在の進捗（2026年12月）</span><span lang="en">Where it stands (December 2026)</span></p>
+          <ul class="status-fixes">
+            <li><span lang="ja">済：MACL を再現。公開コードの条件の違いで、どのモデルも論文の約半分の精度にとどまることを確認</span><span lang="en">Done: reproduced MACL; every model reaches about half the paper's numbers, traced to differences in the public code's setup</span></li>
+            <li><span lang="ja">済：価格・カテゴリ経路でベースを改善。ただし2018データでは改善の約9割がカテゴリ由来で、価格単体の効果は小さいと判明</span><span lang="en">Done: the price-and-category path improves the base models, but on the 2018 data about 90% of the gain comes from category; price alone adds little</span></li>
+            <li><span lang="ja">済：全商品に価格がある 2023 Grocery では、価格そのものの効果が統計的に有意</span><span lang="en">Done: on 2023 Grocery, where every item has a price, price itself has a significant effect</span></li>
+            <li><span lang="ja">次：3シードでの再実験と、リピート購入を考慮したベースラインとの比較</span><span lang="en">Next: a 3-seed re-run and a comparison with a repeat-purchase-aware baseline</span></li>
+          </ul>
+        </section>
+        <p class="note"><span lang="ja">※ 数値は現時点で1シードの結果です。</span><span lang="en">Figures are single-seed results so far.</span></p>
+      </article>
     </section>
 
     <section class="rows" id="about">
-      <span class="num">05</span>
+      <span class="num">06</span>
       <dl>
         <dt><span lang="ja">長期インターン</span><span lang="en">Internship</span></dt>
         <dd><span lang="ja">SmartAvatar B.V.（オランダ）— 音声クローン「Smile」と評価設計</span><span lang="en">SmartAvatar B.V. (Netherlands) — voice-clone app "Smile" and its evaluation</span></dd>
@@ -233,7 +267,7 @@
     </section>
 
     <footer class="contact" id="contact">
-      <span class="num">06</span>
+      <span class="num">07</span>
       <div>
         <p class="contact-line"><span lang="ja">ご覧いただきありがとうございます。</span><span lang="en">Thank you for visiting.</span></p>
         <div class="links">

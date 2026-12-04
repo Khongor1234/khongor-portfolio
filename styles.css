@@ -241,3 +241,10 @@ html { scroll-padding-top: calc(24px + env(safe-area-inset-top)); }
 /* soronzonshop.com link: the Smile capsule with the live dot instead of a wave. */
 .try-live .status-live { gap: 0; }
 .try-live:hover .status-live { color: inherit; }
+
+/* Research progress: the stock app's status card, plain (no live dot, no track). */
+.progress { margin: 32px 0 24px calc(var(--gutter) + 48px); padding: 22px 26px; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+@media (max-width: 760px) { .progress { margin-left: 0; padding: 18px; } }
+
+/* app-shell.css paints html navy for the old film; with the film gone, the paper shows behind everything (:root beats html). */
+:root { background: var(--paper); }
