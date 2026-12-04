@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Gombo Khongor — Portfolio</title>
-  <meta name="description" content="Gombo Khongor: AI systems built for real users — receipt OCR for a family shop, voice cloning for non-native speakers, and a five-agent counseling prototype.">
+  <meta name="description" content="Gombo Khongor: AI systems built for real users — a stock app (ERP) with receipt OCR and its public shop site, voice cloning for non-native speakers, and a five-agent counseling prototype.">
   <meta property="og:title" content="Gombo Khongor — Portfolio">
-  <meta property="og:description" content="AI systems built for real users: receipt OCR, voice cloning, multi-agent counseling.">
+  <meta property="og:description" content="AI systems built for real users: a stock app with receipt OCR, its public shop site, voice cloning, multi-agent counseling.">
   <meta property="og:type" content="profile">
   <meta property="og:image" content="https://khongor-portfolio.vercel.app/assets/profile.jpg">
   <link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml">
@@ -14,13 +14,10 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="manifest" href="manifest.webmanifest">
   <meta name="apple-mobile-web-app-title" content="Khongor">
-  <meta name="theme-color" content="#0e1430">
+  <meta name="theme-color" content="#f9f8f4">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="/app-shell.css">
   <script src="/app-shell.js"></script>
@@ -43,258 +40,130 @@
   <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="#top">Gombo Khongor</a>
-    <nav class="nav" aria-label="Sections">
-      <a href="#work">Work</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <div class="lang-switch" role="group" aria-label="Language">
-      <button type="button" data-set-lang="ja">日本語</button>
-      <button type="button" data-set-lang="en">EN</button>
-    </div>
-  </header>
+  <main class="page">
+    <header class="top">
+      <div class="who">
+        <img class="portrait" src="assets/profile.jpg" alt="Gombo Khongor" width="56" height="56">
+        <div>
+          <h1>Gombo Khongor</h1>
+          <p class="muted">AI Engineer · <span lang="ja">28卒 · 東京</span><span lang="en">Class of 2028 · Tokyo</span></p>
+        </div>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-set-lang="ja">日本語</button>
+        <button type="button" data-set-lang="en">EN</button>
+      </div>
+    </header>
 
-  <!-- Scroll film (generated with Higgsfield): the page's scroll plays it forward and back. -->
-  <section class="film" id="film" data-film aria-label="Introduction film">
-    <div class="film-stage">
-      <picture>
-        <source media="(max-width: 760px)" srcset="assets/film/film-mobile-poster.jpg">
-        <img class="film-poster" src="assets/film/film-poster.jpg" alt="" width="1920" height="1080" fetchpriority="high">
-      </picture>
-      <video class="film-video" muted playsinline preload="none" aria-hidden="true" data-src="assets/film/film.mp4" data-mobile-src="assets/film/film-mobile.mp4"></video>
-      <div class="film-progress" aria-hidden="true"><span></span></div>
-    </div>
-    <div class="film-story">
-      <div class="film-chapter">
-        <div class="film-copy">
-          <p class="film-kicker">Gombo Khongor · AI Engineer · <span lang="ja">28卒</span><span lang="en">Class of 2028</span></p>
-          <p class="film-title"><span lang="ja">一枚のレシートから、<br>動くAIへ。</span><span lang="en">From a shop slip<br>to AI that works.</span></p>
-          <p class="film-body"><span lang="ja">スクロールすると、3つのプロジェクトをたどります。</span><span lang="en">Scroll to follow three projects.</span></p>
-          <span class="film-cue" aria-hidden="true"><i></i></span>
-        </div>
-      </div>
-      <div class="film-chapter">
-        <div class="film-copy">
-          <p class="film-kicker">01 · <span lang="ja">個人開発 · 稼働中</span><span lang="en">Solo · in daily use</span></p>
-          <p class="film-title"><span lang="ja">母の確認作業、<br>1時間から10分へ。</span><span lang="en">Mom's checking:<br>1 hour to 10 minutes.</span></p>
-          <a class="film-more" href="#work-stock"><span lang="ja">詳しく見る</span><span lang="en">See the stock app</span> <i aria-hidden="true">↓</i></a>
-        </div>
-      </div>
-      <div class="film-chapter">
-        <div class="film-copy">
-          <p class="film-kicker">02 · <span lang="ja">長期インターン · SmartAvatar B.V.</span><span lang="en">Internship · SmartAvatar B.V.</span></p>
-          <p class="film-title"><span lang="ja">10秒の声から、<br>本人の声を。</span><span lang="en">A voice copied<br>from 10 seconds.</span></p>
-          <a class="film-more" href="#work-smile"><span lang="ja">詳しく見る</span><span lang="en">See Smile</span> <i aria-hidden="true">↓</i></a>
-        </div>
-      </div>
-      <div class="film-chapter">
-        <div class="film-copy">
-          <p class="film-kicker">03 · <span lang="ja">個人開発 · 試作</span><span lang="en">Solo · prototype</span></p>
-          <p class="film-title"><span lang="ja">5つの感情が、<br>ひとつの返事を選ぶ。</span><span lang="en">Five emotions,<br>one kind reply.</span></p>
-          <a class="film-more" href="#work-miracle"><span lang="ja">詳しく見る</span><span lang="en">See Miracle Head</span> <i aria-hidden="true">↓</i></a>
-        </div>
-      </div>
-    </div>
-  </section>
+    <p class="bio">
+      <span lang="ja">電気通信大学 大学院 修士1年（2028年3月修了予定、推薦システム研究）。家族の店の業務システムから海外企業での長期インターンまで、使う人の声を聞きながら、要件定義からテスト・運用まで一人で作り切ります。</span>
+      <span lang="en">M1 master's student at The University of Electro-Communications, Tokyo (graduating March 2028; recommender systems). From my family's shop to a long-term internship in the Netherlands, I build AI systems end to end — requirements, tests and operation — while listening to the people who use them.</span>
+    </p>
 
-  <main class="col" id="top">
-    <section class="intro">
-      <img class="portrait" src="assets/profile.jpg" alt="Gombo Khongor" width="120" height="150">
-      <div>
-        <p class="label">AI Engineer · <span lang="ja">28卒</span><span lang="en">Class of 2028</span></p>
-        <h1>
-          <span lang="ja">身近な人の仕事を、<br>AIで実際に変える。</span>
-          <span lang="en">AI that changes<br>real people's work.</span>
-        </h1>
-        <p class="lead">
-          <span lang="ja">電気通信大学 大学院 修士1年（2028年3月修了予定）。家族の店の業務システムから海外企業での長期インターンまで、使う人の声を聞きながら、要件定義からテスト・運用まで一人で作り切ります。</span>
-          <span lang="en">M1 master's student at The University of Electro-Communications, Tokyo (graduating March 2028). From my family's shop to a long-term internship in the Netherlands, I build AI systems end to end — requirements, tests and operation — while listening to the people who use them.</span>
-        </p>
-        <div class="facts">
-          <span lang="ja">東京</span><span lang="en">Tokyo</span>
-          <span lang="ja">モンゴル出身</span><span lang="en">From Mongolia</span>
-          <span>JLPT N1</span>
-          <span>TOEIC 875 / IELTS 6.5</span>
-        </div>
-      </div>
-    </section>
+    <p class="links">
+      <a href="https://github.com/Khongor1234" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/khongor-gombo-8133b8221/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://www.youtube.com/@gombokhongor7639" target="_blank" rel="noopener">YouTube</a>
+    </p>
 
     <section id="work">
-      <!-- 01 Receipt OCR -->
+      <h2 class="section-title"><span lang="ja">プロジェクト</span><span lang="en">Work</span></h2>
+
       <article class="work" id="work-stock">
-        <div class="work-head">
-          <span class="num">01</span>
-          <h2><span lang="ja">母が毎日使う在庫管理Webアプリ（レシートOCR付き）</span><span lang="en">A stock web app my mother uses every day, with receipt OCR built in</span></h2>
-          <span class="role"><span lang="ja">個人開発 · 稼働中</span><span lang="en">Solo · in daily use</span></span>
-        </div>
-        <div class="frame" lang="ja"><iframe src="https://www.youtube-nocookie.com/embed/5LrT9G5TpbU?rel=0" title="【月額0円】母の在庫チェック1時間→10分｜家族の店のWebアプリ【ポートフォリオ v2】" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
-        <div class="frame" lang="en"><iframe src="https://www.youtube-nocookie.com/embed/BJmDp-TqitU?rel=0" title="$0/month: Mom's Stock Check 1 Hour to 10 Minutes - Family Shop Web App (Portfolio v2)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
-        <section class="status" aria-label="Production status">
-          <div class="status-head">
-            <span class="status-live"><i aria-hidden="true"></i><span lang="ja">本番稼働中</span><span lang="en">In production</span></span>
-            <span class="status-since"><span lang="ja">2026年10月から毎日稼働</span><span lang="en">Running every day since October 2026</span></span>
-          </div>
-          <div class="status-track" aria-hidden="true">
-            <span class="status-fill"></span>
-            <span class="status-tick" style="left:0">10月 · Oct</span>
-            <span class="status-tick" style="left:67%">11月 · Nov</span>
-            <span class="status-tick status-now"><span lang="ja">今日</span><span lang="en">Today</span></span>
-          </div>
-          <div class="status-body">
-            <div>
-              <p class="status-label"><span lang="ja">状態</span><span lang="en">Status</span></p>
-              <p><span lang="ja">大きな障害なく安定稼働。今は細かなエッジケースの修正だけを続けています。</span><span lang="en">Stable, with no outages. The work now is small edge-case fixes.</span></p>
-            </div>
-            <div>
-              <p class="status-label"><span lang="ja">最近の修正例</span><span lang="en">Recent fixes, for example</span></p>
-              <ul class="status-fixes">
-                <li><span lang="ja">読み取りに時間がかかったレシートは、最大3回まで自動で再読み取り</span><span lang="en">A receipt that reads too slowly is retried by itself, up to three times</span></li>
-                <li><span lang="ja">削除した商品名を再入力すると、以前の価格ごと復元</span><span lang="en">Typing a removed product's name again brings it back with its prices</span></li>
-                <li><span lang="ja">二重に書かれたセルを、レシートの内容どおりに修正</span><span lang="en">Cells written twice are put back to what their receipts say</span></li>
-              </ul>
-            </div>
-          </div>
-          <p class="status-lock"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10V7a5 5 0 0 1 10 0v3h1a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zm2 0h6V7a3 3 0 0 0-6 0z"/></svg><span lang="ja">アプリ本体は公開していません。実際の店の在庫と売上を扱う業務システムのため、Cloudflare Access とデータベースの許可リストの二重の鍵の内側にあります。上の動画は価格と店舗情報をぼかした実際の画面です。</span><span lang="en">The app itself is not public: it holds a real shop's stock and sales, so it sits behind two locks (Cloudflare Access, then a database allowlist). The video above shows the real screens with prices and shop details blurred.</span></p>
-        </section>
-        <div class="work-body">
-          <p>
-            <span lang="ja">家族の家電店（モンゴル）の在庫表（Google スプレッドシート＋Apps Script）を、スマホでもパソコンでも使えるWebアプリに作り直しました。スタッフがレシートを撮ると Gemini が行を読み取り、母が「正しい／関係なし」を選ぶと、母のスプレッドシートそっくりの在庫表に記入されます。表の色は操作できます。緑のセルを開くと元のレシート、チェック1つで表に反映。母は今、これなしでは作業したがりません。</span>
-            <span lang="en">I rebuilt my family's appliance-shop stock books (Google Sheets + Apps Script, Mongolia) as a web app that works on a phone and a computer. Staff photograph a slip, Gemini reads its lines, and my mother ticks correct or not relevant; the number goes into a stock book that looks like her spreadsheet. Its colours are live: a green cell opens its receipt, and one tick writes into the book. She now prefers not to work without it.</span>
-          </p>
-          <div>
-            <ul class="ledger">
-              <li><span lang="ja">母の確認作業</span><span lang="en">Mom's daily checking</span><b>1h → 10min</b></li>
-              <li><span lang="ja">結果が出るまで（1セル、ローカル計測）</span><span lang="en">Time to a result (one cell, local)</span><b>~10min → 41ms</b></li>
-              <li><span lang="ja">元の表と一致した残高</span><span lang="en">Balances matching the original sheet</span><b>12,944</b></li>
-              <li><span lang="ja">自動テスト</span><span lang="en">Automated tests</span><b>1,600+</b></li>
-            </ul>
-            <p class="stack">React · TypeScript · Supabase (PostgreSQL, RLS, Realtime) · Gemini API · Cloudflare Workers + Access · Claude Code</p>
-          </div>
-        </div>
-        <p class="note"><span lang="ja">※ セキュリティ：二重の鍵（Cloudflare Access と、全テーブルに行レベルセキュリティを掛けたデータベース側の許可リスト）。ブラウザには公開キーのみ、AIキーはサーバー側の秘密。第三者が読み書きできないことをデータベーステストで確認しています。</span><span lang="en">Security: two locks (Cloudflare Access, then a database allowlist with row-level security on every table). The browser holds only a publishable key and the AI key stays a server-side secret. Database tests prove a stranger can read and write nothing.</span></p>
+        <h3><span lang="ja">在庫管理Webアプリ（ERP）とレシートOCR</span><span lang="en">Stock web app (ERP) with receipt OCR</span></h3>
+        <p class="meta"><span class="live" aria-hidden="true"></span><span lang="ja">個人開発 · 2026年10月から本番稼働中</span><span lang="en">Solo · in production since October 2026</span></p>
+        <p>
+          <span lang="ja">家族の家電店（モンゴル）の在庫表（Google スプレッドシート＋Apps Script）を Webアプリに作り直しました。スタッフがレシートを撮ると Gemini が行を読み取り、母が「正しい／関係なし」を選ぶと在庫表に記入されます。母の確認作業は1時間から10分に。</span>
+          <span lang="en">I rebuilt my family's appliance-shop stock books (Google Sheets + Apps Script, Mongolia) as a web app. Staff photograph a slip, Gemini reads its lines, and my mother ticks correct or not relevant; the number goes into the stock book. Her daily checking went from 1 hour to 10 minutes.</span>
+        </p>
+        <p class="numbers">
+          <span><b>1h → 10min</b> <span lang="ja">確認作業</span><span lang="en">daily checking</span></span>
+          <span><b>12,944</b> <span lang="ja">元の表と一致した残高</span><span lang="en">balances matching the sheet</span></span>
+          <span><b>1,600+</b> <span lang="ja">自動テスト</span><span lang="en">tests</span></span>
+        </p>
+        <p class="stack">React · TypeScript · Supabase (PostgreSQL, RLS, Realtime) · Gemini API · Cloudflare Workers + Access</p>
+        <p class="actions">
+          <a lang="ja" href="https://www.youtube.com/watch?v=5LrT9G5TpbU" target="_blank" rel="noopener">動画を見る ↗</a>
+          <a lang="en" href="https://www.youtube.com/watch?v=BJmDp-TqitU" target="_blank" rel="noopener">Watch the video ↗</a>
+          <span class="muted"><span lang="ja">アプリ本体は非公開（Cloudflare Access ＋ DB許可リスト）</span><span lang="en">The app itself is private (Cloudflare Access + DB allowlist)</span></span>
+        </p>
       </article>
 
-      <!-- 02 soronzonshop.com -->
       <article class="work" id="work-shop">
-        <div class="work-head">
-          <span class="num">02</span>
-          <h2><span lang="ja">soronzonshop.com：在庫アプリ（ERP）とつながる店の公開サイト</span><span lang="en">soronzonshop.com: the shop's public site, wired to the stock app (ERP)</span></h2>
-          <span class="role"><span lang="ja">個人開発 · 本番稼働中</span><span lang="en">Solo · live in production</span></span>
-        </div>
-        <a class="try-demo try-live" href="https://soronzonshop.com/" target="_blank" rel="noopener"><span class="status-live" aria-hidden="true"><i></i></span><span lang="ja">本番サイトを開く</span><span lang="en">Open the live site</span> · soronzonshop.com <b aria-hidden="true">↗</b></a>
-        <div class="work-body">
-          <p>
-            <span lang="ja">01 の在庫管理アプリ（ERP）と同じデータベースにつながった、家電店2店舗の公開サイトです。商品・表示価格・写真は ERP から書き出して静的ページを生成。商品ページの「在庫あり／なし」は ERP の最終残高をその場で読み（1分キャッシュ、個数は出さない）、在庫がない商品の取り寄せ依頼は ERP の「サイトの依頼」画面に直接届きます。チャットは Gemini がページに載っている商品だけから答えます。</span>
-            <span lang="en">The public site of the family's two appliance shops, connected to the same database as the stock app (ERP) in 01. Products, shown prices and photos are exported from the ERP and built into static pages. A product page's "in stock / not in stock" reads the ERP's closing balance live (cached one minute, never the count), and a request for an item no shop has goes straight into the ERP's "Site requests" screen. The chat is Gemini, answering only from the goods on the pages.</span>
-          </p>
-          <div>
-            <ul class="ledger">
-              <li><span lang="ja">掲載商品</span><span lang="en">Products listed</span><b>50</b></li>
-              <li><span lang="ja">在庫表示の遅れ</span><span lang="en">Stock shown within</span><b>≤1min</b></li>
-              <li><span lang="ja">自動テスト</span><span lang="en">Automated tests</span><b>206</b></li>
-            </ul>
-            <p class="stack">JavaScript (ES modules) · Cloudflare Workers · Supabase (PostgreSQL RPC, RLS) · Gemini API · Claude Code</p>
-          </div>
-        </div>
-        <p class="note"><span lang="ja">※ 公開サイトは秘密鍵を持たず、データベース関数が返す「あり／なし」と依頼の受付だけを使います。AI クローラーは遮断し、API は店自身のページからの呼び出しだけを受け付けます。</span><span lang="en">The public site holds no secret key: it only uses database functions that return yes/no and take requests. AI crawlers are blocked, and the APIs answer only the shop's own pages.</span></p>
+        <h3><span lang="ja">soronzonshop.com：ERP とつながる店の公開サイト</span><span lang="en">soronzonshop.com: the shop's public site, wired to the ERP</span></h3>
+        <p class="meta"><span class="live" aria-hidden="true"></span><span lang="ja">個人開発 · 本番稼働中</span><span lang="en">Solo · live in production</span></p>
+        <p>
+          <span lang="ja">上の ERP と同じデータベースにつながった、家電店2店舗の公開サイトです。商品・価格・写真は ERP から静的ページを生成。在庫の有無は ERP の残高をその場で読み（個数は出さない）、取り寄せ依頼は ERP の画面に直接届きます。チャットは Gemini がページ上の商品だけから答えます。</span>
+          <span lang="en">The public site of the family's two appliance shops, on the same database as the ERP above. Products, prices and photos are built into static pages from the ERP. In-stock status reads the ERP's balance live (never the count), and requests for missing items land straight in the ERP. The chat is Gemini, answering only from the goods on the pages.</span>
+        </p>
+        <p class="numbers">
+          <span><b>50</b> <span lang="ja">掲載商品</span><span lang="en">products</span></span>
+          <span><b>≤1min</b> <span lang="ja">在庫の反映</span><span lang="en">stock delay</span></span>
+          <span><b>206</b> <span lang="ja">自動テスト</span><span lang="en">tests</span></span>
+        </p>
+        <p class="stack">JavaScript (ES modules) · Cloudflare Workers · Supabase (PostgreSQL RPC, RLS) · Gemini API</p>
+        <p class="actions">
+          <a href="https://soronzonshop.com/" target="_blank" rel="noopener">soronzonshop.com ↗</a>
+        </p>
       </article>
 
-      <!-- 03 Smile -->
       <article class="work" id="work-smile">
-        <div class="work-head">
-          <span class="num">03</span>
-          <h2><span lang="ja">Smile：非母語話者の声を本人に近く再現</span><span lang="en">Smile: recreating a non-native speaker's voice</span></h2>
-          <span class="role"><span lang="ja">長期インターン · SmartAvatar B.V.</span><span lang="en">Internship · SmartAvatar B.V.</span></span>
-        </div>
-        <div class="frame" lang="ja"><iframe src="https://www.youtube-nocookie.com/embed/JTQRukLN9Ko?rel=0" title="Smile：非母語話者の声を本人に近く再現" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
-        <div class="frame" lang="en"><iframe src="https://www.youtube-nocookie.com/embed/Ors9jO2gufY?rel=0" title="Smile: Recreating a Non-Native Speaker's Voice" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
-        <a class="try-demo" href="demo/smile/"><span class="try-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span lang="ja">デモで声を聞き比べる</span><span lang="en">Listen in the demo</span> <b aria-hidden="true">↗</b></a>
-        <div class="work-body">
-          <p>
-            <span lang="ja">声のデジタルツインの第一段階。少しの録音から本人の声を複製し、その声でAIが会話するアプリと、天井（本人の別録音）と床（別人）を必ず測る評価の物差しを作りました。</span>
-            <span lang="en">The first step of a voice digital twin: an app that copies a person's voice from a short recording and lets an AI talk in it, plus a ruler that always measures against a ceiling (the person's other recordings) and a floor (other people).</span>
-          </p>
-          <div>
-            <ul class="ledger">
-              <li><span lang="ja">10秒の声からの本人らしさ</span><span lang="en">Likeness from 10 s of voice</span><b>93%</b></li>
-              <li><span lang="ja">LoRA 追加学習（天井比）</span><span lang="en">LoRA training (of ceiling)</span><b>90% → 95%</b></li>
-              <li><span lang="ja">比較した声のモデル</span><span lang="en">Voice models compared</span><b>7</b></li>
-              <li><span lang="ja">代償：文字誤り</span><span lang="en">Cost: letter errors</span><b>0.7% → 3.2%</b></li>
-            </ul>
-            <p class="stack">Chatterbox · LoRA (peft) · Whisper · ECAPA-TDNN · Google Cloud</p>
-          </div>
-        </div>
-        <p class="note"><span lang="ja">※ 93% は公開データ LJSpeech で、本人の別の録音を天井として測った値です。</span><span lang="en">The 93% is measured on the public LJSpeech data against the person's own other recordings.</span></p>
+        <h3><span lang="ja">Smile：非母語話者の声を本人に近く再現</span><span lang="en">Smile: recreating a non-native speaker's voice</span></h3>
+        <p class="meta"><span lang="ja">長期インターン · SmartAvatar B.V.（オランダ）</span><span lang="en">Internship · SmartAvatar B.V. (Netherlands)</span></p>
+        <p>
+          <span lang="ja">声のデジタルツインの第一段階。少しの録音から本人の声を複製し、その声でAIが会話するアプリと、天井（本人の別録音）と床（別人）を必ず測る評価の物差しを作りました。</span>
+          <span lang="en">The first step of a voice digital twin: an app that copies a person's voice from a short recording and lets an AI talk in it, plus a ruler that always measures against a ceiling (the person's other recordings) and a floor (other people).</span>
+        </p>
+        <p class="numbers">
+          <span><b>93%</b> <span lang="ja">10秒の声からの本人らしさ*</span><span lang="en">likeness from 10 s*</span></span>
+          <span><b>90% → 95%</b> <span lang="ja">LoRA 追加学習</span><span lang="en">with LoRA</span></span>
+          <span><b>7</b> <span lang="ja">比較したモデル</span><span lang="en">models compared</span></span>
+        </p>
+        <p class="stack">Chatterbox · LoRA (peft) · Whisper · ECAPA-TDNN · Google Cloud</p>
+        <p class="actions">
+          <a href="demo/smile/"><span lang="ja">デモで聞き比べる</span><span lang="en">Listen in the demo</span> ↗</a>
+          <a lang="ja" href="https://www.youtube.com/watch?v=JTQRukLN9Ko" target="_blank" rel="noopener">動画を見る ↗</a>
+          <a lang="en" href="https://www.youtube.com/watch?v=Ors9jO2gufY" target="_blank" rel="noopener">Watch the video ↗</a>
+        </p>
+        <p class="note"><span lang="ja">* 公開データ LJSpeech で、本人の別録音を天井として測定。代償として文字誤りは 0.7% → 3.2%。</span><span lang="en">* Measured on public LJSpeech data against the person's own other recordings. The cost: letter errors rose from 0.7% to 3.2%.</span></p>
       </article>
 
-      <!-- 04 Miracle Head -->
       <article class="work" id="work-miracle">
-        <div class="work-head">
-          <span class="num">04</span>
-          <h2><span lang="ja">Miracle Head：5つの感情エージェントの相談AI</span><span lang="en">Miracle Head: counseling AI with five emotion agents</span></h2>
-          <span class="role"><span lang="ja">個人開発 · 試作</span><span lang="en">Solo · prototype</span></span>
-        </div>
-        <a class="frame demo" href="https://miracle-head.vercel.app" target="_blank" rel="noopener">
-          <span class="characters" aria-hidden="true"><img src="assets/characters/joy.png" alt=""><img src="assets/characters/sadness.png" alt=""><img src="assets/characters/anger.png" alt=""><img src="assets/characters/fear.png" alt=""><img src="assets/characters/disgust.png" alt=""></span>
-          <span class="demo-label"><span lang="ja">デモを開く ↗</span><span lang="en">Open the demo ↗</span></span>
-        </a>
-        <div class="work-body">
-          <p>
-            <span lang="ja">ヨロコビ・カナシミ・イカリ・ビビリ・ムカムカが返答案を書き、互いの案を読んで修正し、相互採点で最良の1つを選びます。危機的な言葉には安全プロンプトで対応します。</span>
-            <span lang="en">Joy, Sadness, Anger, Fear and Disgust each draft a reply, revise it after reading the others, then score each other's drafts to pick one. Crisis wording switches to a safety prompt.</span>
-          </p>
-          <div>
-            <ul class="ledger">
-              <li><span lang="ja">エージェント</span><span lang="en">Agents</span><b>5</b></li>
-              <li><span lang="ja">検討ラウンド</span><span lang="en">Review rounds</span><b>2</b></li>
-            </ul>
-            <p class="stack">FastAPI · React · Gemini API · <a href="https://github.com/Khongor1234/miracle_head" target="_blank" rel="noopener">GitHub ↗</a></p>
-          </div>
-        </div>
-        <p class="note"><span lang="ja">※ 支援的なロールプレイの試作であり、臨床用ツールではありません。</span><span lang="en">A supportive role-play prototype, not a clinical tool.</span></p>
+        <h3><span lang="ja">Miracle Head：5つの感情エージェントの相談AI</span><span lang="en">Miracle Head: counseling AI with five emotion agents</span></h3>
+        <p class="meta"><span lang="ja">個人開発 · 試作</span><span lang="en">Solo · prototype</span></p>
+        <p>
+          <span lang="ja">ヨロコビ・カナシミ・イカリ・ビビリ・ムカムカが返答案を書き、互いの案を読んで修正し、相互採点で最良の1つを選びます。危機的な言葉には安全プロンプトで対応します。臨床用ツールではありません。</span>
+          <span lang="en">Joy, Sadness, Anger, Fear and Disgust each draft a reply, revise it after reading the others, then score each other's drafts to pick one. Crisis wording switches to a safety prompt. Not a clinical tool.</span>
+        </p>
+        <p class="stack">FastAPI · React · Gemini API</p>
+        <p class="actions">
+          <a href="https://miracle-head.vercel.app" target="_blank" rel="noopener"><span lang="ja">デモ</span><span lang="en">Demo</span> ↗</a>
+          <a href="https://github.com/Khongor1234/miracle_head" target="_blank" rel="noopener">GitHub ↗</a>
+        </p>
       </article>
     </section>
 
-    <section class="rows" id="about">
-      <span class="num">05</span>
+    <section id="about">
+      <h2 class="section-title"><span lang="ja">経歴・スキル</span><span lang="en">About</span></h2>
       <dl>
-        <dt><span lang="ja">長期インターン</span><span lang="en">Internship</span></dt>
-        <dd><span lang="ja">SmartAvatar B.V.（オランダ）— 音声クローン「Smile」と評価設計</span><span lang="en">SmartAvatar B.V. (Netherlands) — voice-clone app "Smile" and its evaluation</span></dd>
-        <dt><span lang="ja">業務システム開発</span><span lang="en">Business systems</span></dt>
-        <dd><span lang="ja">家族経営の家電店（モンゴル）— 在庫管理Webアプリ（ERP）、レシート OCR、ERP とつながる公開サイト soronzonshop.com</span><span lang="en">Family appliance shop (Mongolia) — stock web app (ERP), receipt OCR, and the public site soronzonshop.com wired to it</span></dd>
         <dt><span lang="ja">大学院</span><span lang="en">Education</span></dt>
-        <dd><span lang="ja">電気通信大学 大学院 修士1年（2028年3月修了予定）— 推薦システム研究</span><span lang="en">The University of Electro-Communications, M1 (graduating March 2028) — recommender systems</span></dd>
-        <dt><span lang="ja">AI・機械学習</span><span lang="en">AI / ML</span></dt>
-        <dd><span lang="ja">LLM API、マルチエージェント、音声合成・認識、LoRA 追加学習、評価設計</span><span lang="en">LLM APIs, multi-agent design, TTS and ASR, LoRA fine-tuning, evaluation design</span></dd>
-        <dt><span lang="ja">開発・インフラ</span><span lang="en">Engineering</span></dt>
-        <dd>Python, TypeScript, FastAPI, React, Google Apps Script, Vercel, Cloudflare, Supabase, TDD</dd>
+        <dd><span lang="ja">電気通信大学 大学院 修士1年（2028年3月修了予定）— 推薦システム</span><span lang="en">The University of Electro-Communications, M1 (March 2028) — recommender systems</span></dd>
+        <dt><span lang="ja">インターン</span><span lang="en">Internship</span></dt>
+        <dd>SmartAvatar B.V. <span lang="ja">（オランダ）— 音声クローンと評価設計</span><span lang="en">(Netherlands) — voice cloning and evaluation</span></dd>
+        <dt><span lang="ja">業務システム</span><span lang="en">Business systems</span></dt>
+        <dd><span lang="ja">家族経営の家電店（モンゴル）— ERP、レシートOCR、公開サイト</span><span lang="en">Family appliance shop (Mongolia) — ERP, receipt OCR, public site</span></dd>
+        <dt>AI / ML</dt>
+        <dd><span lang="ja">LLM API、マルチエージェント、音声合成・認識、LoRA、評価設計</span><span lang="en">LLM APIs, multi-agent design, TTS and ASR, LoRA, evaluation design</span></dd>
+        <dt><span lang="ja">開発</span><span lang="en">Engineering</span></dt>
+        <dd>Python, TypeScript, FastAPI, React, Supabase, Cloudflare, Vercel, TDD</dd>
         <dt><span lang="ja">言語</span><span lang="en">Languages</span></dt>
         <dd><span lang="ja">モンゴル語（母語）、日本語（JLPT N1）、英語（TOEIC 875 / IELTS 6.5）</span><span lang="en">Mongolian (native), Japanese (JLPT N1), English (TOEIC 875 / IELTS 6.5)</span></dd>
       </dl>
     </section>
 
-    <footer class="contact" id="contact">
-      <span class="num">06</span>
-      <div>
-        <p class="contact-line"><span lang="ja">ご覧いただきありがとうございます。</span><span lang="en">Thank you for visiting.</span></p>
-        <div class="links">
-          <a href="https://www.linkedin.com/in/khongor-gombo-8133b8221/" target="_blank" rel="noopener">LinkedIn</a>
-          <a href="https://github.com/Khongor1234" target="_blank" rel="noopener">GitHub</a>
-          <a href="https://www.youtube.com/@gombokhongor7639" target="_blank" rel="noopener">YouTube</a>
-        </div>
-      </div>
-      <figure class="share">
-        <div id="qr" class="qr" role="img" aria-label="QR code for this page"></div>
-        <figcaption><span lang="ja">スキャンして開く</span><span lang="en">Scan to open</span></figcaption>
-      </figure>
-    </footer>
+    <footer class="foot muted">© 2026 Gombo Khongor</footer>
   </main>
 
-  <p class="colophon col">© 2026 Gombo Khongor</p>
-
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js" defer></script>
   <script src="main.js" defer></script>
 </body>
 </html>
