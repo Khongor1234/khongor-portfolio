@@ -79,10 +79,44 @@
     </section>
 
     <section id="work">
-      <!-- 01 Receipt OCR -->
-      <article class="work" id="work-stock">
+      <!-- 01 Research -->
+      <article class="work" id="work-research">
         <div class="work-head">
           <span class="num">01</span>
+          <h2><span lang="ja">修士研究：価格とカテゴリを使うセッション推薦</span><span lang="en">Master's research: session-based recommendation with price and category</span></h2>
+          <span class="role"><span lang="ja">電気通信大学 大学院 · 進行中</span><span lang="en">UEC graduate school · in progress</span></span>
+        </div>
+        <div class="work-body">
+          <p>
+            <span lang="ja">セッション中の閲覧・購入の流れから次の商品を予測する推薦で、商品の価格とカテゴリを手がかりに加える研究です。マルチモーダル対照学習モデル MACL を論文の条件（Amazon 2018）で再現・コード監査し、NARM と SASRec に価格・カテゴリの経路を追加しました。「効いたか」だけでなく「なぜ効くか」を、価格のシャッフル、カテゴリのみの比較、テスト時の価格の入れ替え、McNemar／Wilcoxon 検定で切り分けています。</span>
+            <span lang="en">Session-based recommendation predicts the next item from what a shopper viewed and bought in one session; my research adds each item's price and category as signals. I reproduced and audited the multimodal contrastive model MACL under its paper's protocol (Amazon 2018), then added a price-and-category path to NARM and SASRec. Beyond "did it help", I test why: shuffled prices, category-only variants, swapping prices at test time, and McNemar / Wilcoxon tests.</span>
+          </p>
+          <div>
+            <ul class="ledger">
+              <li><span lang="ja">データセット</span><span lang="en">Datasets</span><b>Amazon 2018 ×5 · 2023 ×1</b></li>
+              <li><span lang="ja">MACL＋価格（Grocery）</span><span lang="en">MACL + price (Grocery)</span><b>+3.5–5.6%</b></li>
+              <li><span lang="ja">カテゴリ内MRR：実価格−シャッフル（2023, SASRec）</span><span lang="en">In-category MRR, real − shuffled price (2023, SASRec)</span><b>+1.08 (p&lt;0.001)</b></li>
+              <li><span lang="ja">次の再実験（3シード）</span><span lang="en">Next re-run (3 seeds)</span><b>240 runs</b></li>
+            </ul>
+            <p class="stack">PyTorch · RecBole · NARM · SASRec · MACL · RTX 4080 · McNemar / Wilcoxon</p>
+          </div>
+        </div>
+        <section class="progress" aria-label="Progress">
+          <p class="status-label"><span lang="ja">現在の進捗（2026年12月）</span><span lang="en">Where it stands (December 2026)</span></p>
+          <ul class="status-fixes">
+            <li><span lang="ja">済：MACL を再現。公開コードの条件の違いで、どのモデルも論文の約半分の精度にとどまることを確認</span><span lang="en">Done: reproduced MACL; every model reaches about half the paper's numbers, traced to differences in the public code's setup</span></li>
+            <li><span lang="ja">済：価格・カテゴリ経路でベースを改善。ただし2018データでは改善の約9割がカテゴリ由来で、価格単体の効果は小さいと判明</span><span lang="en">Done: the price-and-category path improves the base models, but on the 2018 data about 90% of the gain comes from category; price alone adds little</span></li>
+            <li><span lang="ja">済：全商品に価格がある 2023 Grocery では、価格そのものの効果が統計的に有意</span><span lang="en">Done: on 2023 Grocery, where every item has a price, price itself has a significant effect</span></li>
+            <li><span lang="ja">次：3シードでの再実験と、リピート購入を考慮したベースラインとの比較</span><span lang="en">Next: a 3-seed re-run and a comparison with a repeat-purchase-aware baseline</span></li>
+          </ul>
+        </section>
+        <p class="note"><span lang="ja">※ 数値は現時点で1シードの結果です。</span><span lang="en">Figures are single-seed results so far.</span></p>
+      </article>
+
+      <!-- 02 Receipt OCR -->
+      <article class="work" id="work-stock">
+        <div class="work-head">
+          <span class="num">02</span>
           <h2><span lang="ja">母が毎日使う在庫管理Webアプリ（レシートOCR付き）</span><span lang="en">A stock web app my mother uses every day, with receipt OCR built in</span></h2>
           <span class="role"><span lang="ja">個人開発 · 稼働中</span><span lang="en">Solo · in daily use</span></span>
         </div>
@@ -133,18 +167,18 @@
         <p class="note"><span lang="ja">※ セキュリティ：二重の鍵（Cloudflare Access と、全テーブルに行レベルセキュリティを掛けたデータベース側の許可リスト）。ブラウザには公開キーのみ、AIキーはサーバー側の秘密。第三者が読み書きできないことをデータベーステストで確認しています。</span><span lang="en">Security: two locks (Cloudflare Access, then a database allowlist with row-level security on every table). The browser holds only a publishable key and the AI key stays a server-side secret. Database tests prove a stranger can read and write nothing.</span></p>
       </article>
 
-      <!-- 02 soronzonshop.com -->
+      <!-- 03 soronzonshop.com -->
       <article class="work" id="work-shop">
         <div class="work-head">
-          <span class="num">02</span>
+          <span class="num">03</span>
           <h2><span lang="ja">soronzonshop.com：在庫アプリ（ERP）とつながる店の公開サイト</span><span lang="en">soronzonshop.com: the shop's public site, wired to the stock app (ERP)</span></h2>
           <span class="role"><span lang="ja">個人開発 · 本番稼働中</span><span lang="en">Solo · live in production</span></span>
         </div>
         <a class="try-demo try-live" href="https://soronzonshop.com/" target="_blank" rel="noopener"><span class="status-live" aria-hidden="true"><i></i></span><span lang="ja">本番サイトを開く</span><span lang="en">Open the live site</span> · soronzonshop.com <b aria-hidden="true">↗</b></a>
         <div class="work-body">
           <p>
-            <span lang="ja">01 の在庫管理アプリ（ERP）と同じデータベースにつながった、家電店2店舗の公開サイトです。商品・表示価格・写真は ERP から書き出して静的ページを生成。商品ページの「在庫あり／なし」は ERP の最終残高をその場で読み（1分キャッシュ、個数は出さない）、在庫がない商品の取り寄せ依頼は ERP の「サイトの依頼」画面に直接届きます。チャットは Gemini がページに載っている商品だけから答えます。</span>
-            <span lang="en">The public site of the family's two appliance shops, connected to the same database as the stock app (ERP) in 01. Products, shown prices and photos are exported from the ERP and built into static pages. A product page's "in stock / not in stock" reads the ERP's closing balance live (cached one minute, never the count), and a request for an item no shop has goes straight into the ERP's "Site requests" screen. The chat is Gemini, answering only from the goods on the pages.</span>
+            <span lang="ja">02 の在庫管理アプリ（ERP）と同じデータベースにつながった、家電店2店舗の公開サイトです。商品・表示価格・写真は ERP から書き出して静的ページを生成。商品ページの「在庫あり／なし」は ERP の最終残高をその場で読み（1分キャッシュ、個数は出さない）、在庫がない商品の取り寄せ依頼は ERP の「サイトの依頼」画面に直接届きます。チャットは Gemini がページに載っている商品だけから答えます。</span>
+            <span lang="en">The public site of the family's two appliance shops, connected to the same database as the stock app (ERP) in 02. Products, shown prices and photos are exported from the ERP and built into static pages. A product page's "in stock / not in stock" reads the ERP's closing balance live (cached one minute, never the count), and a request for an item no shop has goes straight into the ERP's "Site requests" screen. The chat is Gemini, answering only from the goods on the pages.</span>
           </p>
           <div>
             <ul class="ledger">
@@ -158,10 +192,10 @@
         <p class="note"><span lang="ja">※ 公開サイトは秘密鍵を持たず、データベース関数が返す「あり／なし」と依頼の受付だけを使います。AI クローラーは遮断し、API は店自身のページからの呼び出しだけを受け付けます。</span><span lang="en">The public site holds no secret key: it only uses database functions that return yes/no and take requests. AI crawlers are blocked, and the APIs answer only the shop's own pages.</span></p>
       </article>
 
-      <!-- 03 Smile -->
+      <!-- 04 Smile -->
       <article class="work" id="work-smile">
         <div class="work-head">
-          <span class="num">03</span>
+          <span class="num">04</span>
           <h2><span lang="ja">Smile：非母語話者の声を本人に近く再現</span><span lang="en">Smile: recreating a non-native speaker's voice</span></h2>
           <span class="role"><span lang="ja">長期インターン · SmartAvatar B.V.</span><span lang="en">Internship · SmartAvatar B.V.</span></span>
         </div>
@@ -186,10 +220,10 @@
         <p class="note"><span lang="ja">※ 93% は公開データ LJSpeech で、本人の別の録音を天井として測った値です。</span><span lang="en">The 93% is measured on the public LJSpeech data against the person's own other recordings.</span></p>
       </article>
 
-      <!-- 04 Miracle Head -->
+      <!-- 05 Miracle Head -->
       <article class="work" id="work-miracle">
         <div class="work-head">
-          <span class="num">04</span>
+          <span class="num">05</span>
           <h2><span lang="ja">Miracle Head：5つの感情エージェントの相談AI</span><span lang="en">Miracle Head: counseling AI with five emotion agents</span></h2>
           <span class="role"><span lang="ja">個人開発 · 試作</span><span lang="en">Solo · prototype</span></span>
         </div>
@@ -211,40 +245,6 @@
           </div>
         </div>
         <p class="note"><span lang="ja">※ 支援的なロールプレイの試作であり、臨床用ツールではありません。</span><span lang="en">A supportive role-play prototype, not a clinical tool.</span></p>
-      </article>
-
-      <!-- 05 Research -->
-      <article class="work" id="work-research">
-        <div class="work-head">
-          <span class="num">05</span>
-          <h2><span lang="ja">修士研究：価格とカテゴリを使うセッション推薦</span><span lang="en">Master's research: session-based recommendation with price and category</span></h2>
-          <span class="role"><span lang="ja">電気通信大学 大学院 · 進行中</span><span lang="en">UEC graduate school · in progress</span></span>
-        </div>
-        <div class="work-body">
-          <p>
-            <span lang="ja">セッション中の閲覧・購入の流れから次の商品を予測する推薦で、商品の価格とカテゴリを手がかりに加える研究です。マルチモーダル対照学習モデル MACL を論文の条件（Amazon 2018）で再現・コード監査し、NARM と SASRec に価格・カテゴリの経路を追加しました。「効いたか」だけでなく「なぜ効くか」を、価格のシャッフル、カテゴリのみの比較、テスト時の価格の入れ替え、McNemar／Wilcoxon 検定で切り分けています。</span>
-            <span lang="en">Session-based recommendation predicts the next item from what a shopper viewed and bought in one session; my research adds each item's price and category as signals. I reproduced and audited the multimodal contrastive model MACL under its paper's protocol (Amazon 2018), then added a price-and-category path to NARM and SASRec. Beyond "did it help", I test why: shuffled prices, category-only variants, swapping prices at test time, and McNemar / Wilcoxon tests.</span>
-          </p>
-          <div>
-            <ul class="ledger">
-              <li><span lang="ja">データセット</span><span lang="en">Datasets</span><b>Amazon 2018 ×5 · 2023 ×1</b></li>
-              <li><span lang="ja">MACL＋価格（Grocery）</span><span lang="en">MACL + price (Grocery)</span><b>+3.5–5.6%</b></li>
-              <li><span lang="ja">カテゴリ内MRR：実価格−シャッフル（2023, SASRec）</span><span lang="en">In-category MRR, real − shuffled price (2023, SASRec)</span><b>+1.08 (p&lt;0.001)</b></li>
-              <li><span lang="ja">次の再実験（3シード）</span><span lang="en">Next re-run (3 seeds)</span><b>240 runs</b></li>
-            </ul>
-            <p class="stack">PyTorch · RecBole · NARM · SASRec · MACL · RTX 4080 · McNemar / Wilcoxon</p>
-          </div>
-        </div>
-        <section class="progress" aria-label="Progress">
-          <p class="status-label"><span lang="ja">現在の進捗（2026年12月）</span><span lang="en">Where it stands (December 2026)</span></p>
-          <ul class="status-fixes">
-            <li><span lang="ja">済：MACL を再現。公開コードの条件の違いで、どのモデルも論文の約半分の精度にとどまることを確認</span><span lang="en">Done: reproduced MACL; every model reaches about half the paper's numbers, traced to differences in the public code's setup</span></li>
-            <li><span lang="ja">済：価格・カテゴリ経路でベースを改善。ただし2018データでは改善の約9割がカテゴリ由来で、価格単体の効果は小さいと判明</span><span lang="en">Done: the price-and-category path improves the base models, but on the 2018 data about 90% of the gain comes from category; price alone adds little</span></li>
-            <li><span lang="ja">済：全商品に価格がある 2023 Grocery では、価格そのものの効果が統計的に有意</span><span lang="en">Done: on 2023 Grocery, where every item has a price, price itself has a significant effect</span></li>
-            <li><span lang="ja">次：3シードでの再実験と、リピート購入を考慮したベースラインとの比較</span><span lang="en">Next: a 3-seed re-run and a comparison with a repeat-purchase-aware baseline</span></li>
-          </ul>
-        </section>
-        <p class="note"><span lang="ja">※ 数値は現時点で1シードの結果です。</span><span lang="en">Figures are single-seed results so far.</span></p>
       </article>
     </section>
 
