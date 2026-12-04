@@ -312,3 +312,7 @@ html { scroll-padding-top: calc(24px + env(safe-area-inset-top)); }
 @media (max-width: 760px) {
   .site-header { padding-top: calc(20px + env(safe-area-inset-top)); }
 }
+
+/* soronzonshop.com link: the Smile capsule with the live dot instead of a wave. */
+.try-live .status-live { gap: 0; }
+.try-live:hover .status-live { color: inherit; }

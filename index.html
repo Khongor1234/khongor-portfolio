@@ -176,10 +176,35 @@
         <p class="note"><span lang="ja">※ セキュリティ：二重の鍵（Cloudflare Access と、全テーブルに行レベルセキュリティを掛けたデータベース側の許可リスト）。ブラウザには公開キーのみ、AIキーはサーバー側の秘密。第三者が読み書きできないことをデータベーステストで確認しています。</span><span lang="en">Security: two locks (Cloudflare Access, then a database allowlist with row-level security on every table). The browser holds only a publishable key and the AI key stays a server-side secret. Database tests prove a stranger can read and write nothing.</span></p>
       </article>
 
-      <!-- 02 Smile -->
-      <article class="work" id="work-smile">
+      <!-- 02 soronzonshop.com -->
+      <article class="work" id="work-shop">
         <div class="work-head">
           <span class="num">02</span>
+          <h2><span lang="ja">soronzonshop.com：在庫アプリ（ERP）とつながる店の公開サイト</span><span lang="en">soronzonshop.com: the shop's public site, wired to the stock app (ERP)</span></h2>
+          <span class="role"><span lang="ja">個人開発 · 本番稼働中</span><span lang="en">Solo · live in production</span></span>
+        </div>
+        <a class="try-demo try-live" href="https://soronzonshop.com/" target="_blank" rel="noopener"><span class="status-live" aria-hidden="true"><i></i></span><span lang="ja">本番サイトを開く</span><span lang="en">Open the live site</span> · soronzonshop.com <b aria-hidden="true">↗</b></a>
+        <div class="work-body">
+          <p>
+            <span lang="ja">01 の在庫管理アプリ（ERP）と同じデータベースにつながった、家電店2店舗の公開サイトです。商品・表示価格・写真は ERP から書き出して静的ページを生成。商品ページの「在庫あり／なし」は ERP の最終残高をその場で読み（1分キャッシュ、個数は出さない）、在庫がない商品の取り寄せ依頼は ERP の「サイトの依頼」画面に直接届きます。チャットは Gemini がページに載っている商品だけから答えます。</span>
+            <span lang="en">The public site of the family's two appliance shops, connected to the same database as the stock app (ERP) in 01. Products, shown prices and photos are exported from the ERP and built into static pages. A product page's "in stock / not in stock" reads the ERP's closing balance live (cached one minute, never the count), and a request for an item no shop has goes straight into the ERP's "Site requests" screen. The chat is Gemini, answering only from the goods on the pages.</span>
+          </p>
+          <div>
+            <ul class="ledger">
+              <li><span lang="ja">掲載商品</span><span lang="en">Products listed</span><b>50</b></li>
+              <li><span lang="ja">在庫表示の遅れ</span><span lang="en">Stock shown within</span><b>≤1min</b></li>
+              <li><span lang="ja">自動テスト</span><span lang="en">Automated tests</span><b>206</b></li>
+            </ul>
+            <p class="stack">JavaScript (ES modules) · Cloudflare Workers · Supabase (PostgreSQL RPC, RLS) · Gemini API · Claude Code</p>
+          </div>
+        </div>
+        <p class="note"><span lang="ja">※ 公開サイトは秘密鍵を持たず、データベース関数が返す「あり／なし」と依頼の受付だけを使います。AI クローラーは遮断し、API は店自身のページからの呼び出しだけを受け付けます。</span><span lang="en">The public site holds no secret key: it only uses database functions that return yes/no and take requests. AI crawlers are blocked, and the APIs answer only the shop's own pages.</span></p>
+      </article>
+
+      <!-- 03 Smile -->
+      <article class="work" id="work-smile">
+        <div class="work-head">
+          <span class="num">03</span>
           <h2><span lang="ja">Smile：非母語話者の声を本人に近く再現</span><span lang="en">Smile: recreating a non-native speaker's voice</span></h2>
           <span class="role"><span lang="ja">長期インターン · SmartAvatar B.V.</span><span lang="en">Internship · SmartAvatar B.V.</span></span>
         </div>
@@ -204,10 +229,10 @@
         <p class="note"><span lang="ja">※ 93% は公開データ LJSpeech で、本人の別の録音を天井として測った値です。</span><span lang="en">The 93% is measured on the public LJSpeech data against the person's own other recordings.</span></p>
       </article>
 
-      <!-- 03 Miracle Head -->
+      <!-- 04 Miracle Head -->
       <article class="work" id="work-miracle">
         <div class="work-head">
-          <span class="num">03</span>
+          <span class="num">04</span>
           <h2><span lang="ja">Miracle Head：5つの感情エージェントの相談AI</span><span lang="en">Miracle Head: counseling AI with five emotion agents</span></h2>
           <span class="role"><span lang="ja">個人開発 · 試作</span><span lang="en">Solo · prototype</span></span>
         </div>
@@ -233,12 +258,12 @@
     </section>
 
     <section class="rows" id="about">
-      <span class="num">04</span>
+      <span class="num">05</span>
       <dl>
         <dt><span lang="ja">長期インターン</span><span lang="en">Internship</span></dt>
         <dd><span lang="ja">SmartAvatar B.V.（オランダ）— 音声クローン「Smile」と評価設計</span><span lang="en">SmartAvatar B.V. (Netherlands) — voice-clone app "Smile" and its evaluation</span></dd>
         <dt><span lang="ja">業務システム開発</span><span lang="en">Business systems</span></dt>
-        <dd><span lang="ja">家族経営の家電店（モンゴル）— 在庫管理Webアプリとレシート OCR</span><span lang="en">Family appliance shop (Mongolia) — stock web app and receipt OCR</span></dd>
+        <dd><span lang="ja">家族経営の家電店（モンゴル）— 在庫管理Webアプリ（ERP）、レシート OCR、ERP とつながる公開サイト soronzonshop.com</span><span lang="en">Family appliance shop (Mongolia) — stock web app (ERP), receipt OCR, and the public site soronzonshop.com wired to it</span></dd>
         <dt><span lang="ja">大学院</span><span lang="en">Education</span></dt>
         <dd><span lang="ja">電気通信大学 大学院 修士1年（2028年3月修了予定）— 推薦システム研究</span><span lang="en">The University of Electro-Communications, M1 (graduating March 2028) — recommender systems</span></dd>
         <dt><span lang="ja">AI・機械学習</span><span lang="en">AI / ML</span></dt>
@@ -251,7 +276,7 @@
     </section>
 
     <footer class="contact" id="contact">
-      <span class="num">05</span>
+      <span class="num">06</span>
       <div>
         <p class="contact-line"><span lang="ja">ご覧いただきありがとうございます。</span><span lang="en">Thank you for visiting.</span></p>
         <div class="links">
